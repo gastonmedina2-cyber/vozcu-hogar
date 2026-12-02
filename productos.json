@@ -1,0 +1,29 @@
+[
+  {
+    "video": "Top 7 cafeteras superautomáticas",
+    "productos": [
+      ["B0BTZ9BPPL", "1. De'Longhi Eletta Explore", "Hace café frío en menos de 5 minutos"],
+      ["B0CDCM3J5G", "2. De'Longhi Rivelia", "Dos depósitos de grano"],
+      ["B08CBJ8W9W", "3. Philips 5400 LatteGo", "Espuma de leche sin tubos"],
+      ["B076HZ1P4M", "4. Siemens EQ6 plus s500", "Molinillo silencioso"],
+      ["B07MMSHC4R", "5. Philips 2200", "La que más opiniones tiene"],
+      ["B0BWSFGQ49", "6. De'Longhi Magnifica S", "La más estrecha"],
+      ["B0GNMW7QRD", "7. Krups Harmony", "La más sencilla"]
+    ]
+  },
+  {
+    "video": "Barata, media o cara",
+    "productos": [
+      ["B0GNMW7QRD", "La barata: Krups Harmony", "Café solo, sin complicaciones"],
+      ["B08CBJ8W9W", "La del medio: Philips 5400 LatteGo", "La que gana en el vídeo"],
+      ["B0BTZ9BPPL", "La cara: De'Longhi Eletta Explore", "Café frío y más de 50 bebidas"]
+    ]
+  },
+  {
+    "video": "Reseñas de cafeteras",
+    "productos": [
+      ["B06WGTZ874", "De'Longhi Dedica Style", "Espresso manual de 15 cm"],
+      ["B08CBJ8W9W", "Philips 5400 LatteGo", "Superautomática con espuma sin tubos"]
+    ]
+  }
+]
